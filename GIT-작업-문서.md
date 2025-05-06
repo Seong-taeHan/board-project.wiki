@@ -17,11 +17,11 @@
 - doc: 문서 작업
 
 ### branch 명
-- <type>/<이슈번호>-<작업 설명>
+- `<type>`/<이슈번호>-<작업 설명>
   - ex) feature/1-add-README
   - ex) bug/5-fix-null-error
   - ex) refactor/12-user-service
 
 ### commit 메세지
-- <type>: <설명> (#이슈번호)
+- `<type>`: <설명> (#이슈번호)
   - ex) feat: 로그인 기능 구현 (#3)
